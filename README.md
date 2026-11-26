@@ -1,59 +1,68 @@
-# <p align="center">Hi, I'm Matias Tripodi</p>
+# <p align="center">Hola, soy Matías Tripodi</p>
 
-### <p align="center">Functional Analyst & QA | Banking & Fintech | Requirements, UAT & Business Data Analysis</p>
+### <p align="center">Analista Funcional Técnico & QA | Banca y Fintech | Relevamiento, UAT, testing y automatización</p>
 
-I bridge business and technology in banking. 10 years on banking systems: JD Edwards technical consulting, 6 years running core banking production operations, and since 2022, gathering requirements, validating developments and leading UAT as a QA Analyst. Banking Administration Technician.
+Hace 10 años trabajo como nexo entre las necesidades del negocio y los sistemas, en banca y fintech, operaciones de producción del core bancario y, desde 2022, análisis funcional y QA según lo que requiera cada proyecto. Soy Técnico en Administración Bancaria.
 
-I turn a business need into clear requirements, anticipate where a change can fail and what it costs, and make sure what gets built solves the real problem.
-<p align="center">| Argentina | Open to remote work |</p>
+Traduzco una necesidad de negocio en requerimientos claros, anticipo dónde puede fallar un cambio y cuánto cuesta, y me aseguro de que lo que se construye resuelva el problema real.
 
-[LinkedIn](https://www.linkedin.com/in/matias-t-139925a0/) [matiasrtripodi@gmail.com](mailto:matiasrtripodi@gmail.com)
+<p align="center">| Córdoba, Argentina | Remoto, híbrido o presencial |</p>
 
 <p align="center">
-  <img src="Portada.png"/ width="400">
+  <a href="https://www.linkedin.com/in/matias-t-139925a0/">LinkedIn</a> ·
+  <a href="mailto:matiasrtripodi@gmail.com">matiasrtripodi@gmail.com</a>
 </p>
 
-What I do
+<p align="center">
+  <img src="Portada.png" width="400"/>
+</p>
 
-- **Requirements & acceptance criteria:** gather needs with business areas and turn them into scenarios and criteria the team can build and validate.
-- **UAT & stakeholder bridge:** coordinate user acceptance with end users; technical counterpart to vendors.
-- **Risk and impact analysis:** assess each change by its financial, reputational and operational impact.
-- **Interbank certification:** COELSA, Red Link and Interbanking, before services go to production.
-- **Testing:** functional, regression, E2E, smoke and sanity; API testing and automation as support.
-- **Business data:** SQL and operational metrics; I also ran my own business and made decisions with its data.
-- **Banking domain:** transfers | interbank clearing | credit & debit cards | e-checks | QR payments | loans | foreign trade | online banking | core banking
+## Qué hago
 
-## Projects
+- **Análisis funcional:** relevamiento de requerimientos y workshops con las áreas de negocio, casos de uso e historias de usuario (Gherkin / BDD), criterios de aceptación y matriz de trazabilidad.
+- **Modelado:** diagramas de flujo y de secuencia (UML), procesos AS-IS / TO-BE.
+- **UAT y nexo con stakeholders:** coordinación de la aceptación con usuarios finales, go-live, soporte post-implementación y contraparte técnica de proveedores.
+- **Análisis de riesgo e impacto:** evalúo cada cambio según su impacto económico, reputacional y operativo.
+- **Testing:** estrategia basada en riesgo; pruebas funcionales, de integración, regresión, E2E, smoke y sanity; caja blanca y caja negra.
+- **APIs y automatización:** pruebas de APIs de proveedores, validación de contratos Swagger, diseño de mocks y automatización con Playwright y Pytest.
+- **Homologaciones interbancarias:** COELSA, Red Link e Interbanking, antes de la puesta en producción.
+- **Datos de negocio:** SQL y Power BI.
+- **Dominio bancario:** transferencias | clearing interbancario | tarjetas de crédito y débito | cheques electrónicos | pagos con QR | billeteras virtuales | préstamos | comercio exterior | home banking | core bancario
 
-| Project | What it shows | Stack |
+## Proyectos
+
+| Proyecto | Qué muestra | Stack |
 |---|---|---|
-| [**manual_test_case**](https://github.com/MTRIPODI15/manual_test_case) | Analysis of a fund-transfer flow in a demo bank: risk-based plan, test cases and defects with evidence. | Requirements analysis , Risk , Test design |
-| [**api-testing**](https://github.com/MTRIPODI15/api_test.git) | REST API validation: E2E flow, negative cases, Newman running in CI on every push. | Postman , Newman , GitHub Actions |
-| [**automation_suite**](https://github.com/MTRIPODI15/automation_suite) | Business scenarios written in Gherkin (BDD) and automated, with Page Object Model and cross-browser CI. | Gherkin , Python , Playwright , pytest-bdd |
+| [**manual_test_case**](https://github.com/MTRIPODI15/manual_test_case) | Análisis de un flujo de transferencias en un banco demo: plan basado en riesgo, casos de prueba y defectos con evidencia. | Análisis de requerimientos · Riesgo · Diseño de pruebas |
+| [**api_test**](https://github.com/MTRIPODI15/api_test) | Validación de una API REST: flujo E2E, casos negativos y Newman ejecutándose en CI en cada push. | Postman · Newman · GitHub Actions |
+| [**automation_suite**](https://github.com/MTRIPODI15/automation_suite) | Escenarios de negocio escritos en Gherkin (BDD) y automatizados, con Page Object Model y CI cross-browser. | Gherkin · Python · Playwright · pytest-bdd |
 
 ---
 
-## Tools
+## Herramientas
 
-**Analysis:** requirements gathering | acceptance criteria | Gherkin | UML | UAT | AS-IS | TO-BE |
+**Análisis:** relevamiento de requerimientos | criterios de aceptación | Gherkin | UML | Draw.io | UAT | AS-IS | TO-BE
 
-**Data:** SQL | JSON | XML
+**Datos:** SQL | Power BI | JSON | XML
 
-**Testing:** Postman | Newman | Python | Playwright | pytest
+**APIs:** API REST | Postman | Newman | Swagger | cURL
 
-**Workflow:** Jira | Git | GitHub Actions | Unix / SSH | Scrum | Kanban
+**Testing y automatización:** Python | Playwright | Pytest | Cucumber | Page Object Model | JMeter
 
-## Languages
+**Trabajo:** Jira | Confluence | Git | GitHub Actions | Unix / SSH | Scrum | Kanban
 
-Spanish (native), English (B1, studying toward B2)
+## Idiomas
+
+Español (nativo) · Inglés (B1)
 
 ---
 
 <details>
-<summary> En español</summary>
+<summary>In English</summary>
 
-Soy Analista Funcional & QA en banca. Tengo 10 años sobre sistemas bancarios: consultoria en JD Edwards, 6 años en operaciones de produccion del core y, desde 2022, relevamiento, validacion y UAT de desarrollos. Soy Tecnico en Administracion Bancaria.
+Functional Analyst & QA with 10 years in banking and fintech systems: JD Edwards technical consulting, core banking production operations and, since 2022, functional analysis and QA depending on each project's needs. I gather requirements, write user stories and acceptance criteria, lead UAT, and design manual and automated tests (Playwright, Pytest), including API testing against vendor contracts.
 
-[LinkedIn](https://www.linkedin.com/in/matias-t-139925a0/) [matiasrtripodi@gmail.com](mailto:matiasrtripodi@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/matias-t-139925a0/) · [matiasrtripodi@gmail.com](mailto:matiasrtripodi@gmail.com)
 
 </details>
+
