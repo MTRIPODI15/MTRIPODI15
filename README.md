@@ -19,11 +19,11 @@ Traduzco una necesidad de negocio en requerimientos claros, anticipo dónde pued
 - **Modelado:** diagramas de flujo y de secuencia (UML), procesos AS-IS / TO-BE.
 - **UAT y nexo con stakeholders:** coordinación de la aceptación con usuarios finales, go-live, soporte post-implementación y contraparte técnica de proveedores.
 - **Análisis de riesgo e impacto:** evalúo cada cambio según su impacto económico, reputacional y operativo.
-- **Testing:** estrategia basada en riesgo; pruebas funcionales, de integración, regresión, E2E, smoke y sanity; caja blanca y caja negra.
-- **APIs y automatización:** pruebas de APIs de proveedores, validación de contratos Swagger, diseño de mocks y automatización con Playwright y Pytest.
+- **Testing:** estrategia basada en riesgo pruebas funcionales, de integración, regresión, E2E, smoke y sanity; caja blanca y caja negra, .
+- **APIs y automatización:** pruebas de APIs, http, validación de contratos Swagger, diseño de mocks y automatización con Playwright y Pytest, threads, assertion, hooks, Patrones de Diseño como POM, POO, piperline, release, pullrequest.
 - **Homologaciones interbancarias:** COELSA, Red Link e Interbanking, antes de la puesta en producción.
 - **Datos de negocio:** SQL y Power BI.
-- **Dominio bancario:** transferencias | clearing interbancario | tarjetas de crédito y débito | cheques electrónicos | pagos con QR | billeteras virtuales | préstamos | comercio exterior | home banking | core bancario
+- **Dominio bancario:** transferencias | clearing interbancario | tarjetas de crédito y débito | cheques electrónicos | pagos con QR | billeteras virtuales | préstamos | comercio exterior | home banking | core bancario | consiliaciones | maestros de cuentas
 
 ## Proyectos
 
@@ -45,7 +45,9 @@ Traduzco una necesidad de negocio en requerimientos claros, anticipo dónde pued
 
 **Testing y automatización:** Python | Playwright | Pytest | Cucumber | Page Object Model | JMeter
 
-**Trabajo:** Jira | Confluence | Git | GitHub Actions | Unix / SSH | Scrum | Kanban
+**Trabajo:** Jira | Confluence | Git | GitHub Actions | Unix / SSH | Scrum | Kanban | Docker | Jenkins
+
+**IA:** Como acelerador de tareas e investigacion.
 
 ## Idiomas
 
