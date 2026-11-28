@@ -13,10 +13,6 @@ Traduzco una necesidad de negocio en requerimientos claros, anticipo dónde pued
   <a href="mailto:matiasrtripodi@gmail.com">matiasrtripodi@gmail.com</a>
 </p>
 
-<p align="center">
-  <img src="Portada.png" width="400"/>
-</p>
-
 ## Qué hago
 
 - **Análisis funcional:** relevamiento de requerimientos y workshops con las áreas de negocio, casos de uso e historias de usuario (Gherkin / BDD), criterios de aceptación y matriz de trazabilidad.
